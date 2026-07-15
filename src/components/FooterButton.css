@@ -1,0 +1,19 @@
+.footerBtn {
+  padding: 15px;
+
+  display: flex;
+
+  justify-content: center;
+  background: white;
+  position: sticky;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  z-index: 1;
+}
+.footerText {
+  border: none;
+  color: rgb(41, 161, 41);
+  text-decoration: underline;
+  cursor: pointer;
+}
